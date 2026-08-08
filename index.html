@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>민슬 | 감정평가</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.css" />
+<style>
+.light-medium-contrast {
+  --md-sys-color-primary: rgb(0 62 56);
+  --md-sys-color-on-primary: rgb(255 255 255);
+  --md-sys-color-primary-container: rgb(27 122 113);
+  --md-sys-color-on-primary-container: rgb(255 255 255);
+  --md-sys-color-secondary: rgb(34 59 55);
+  --md-sys-color-on-secondary: rgb(255 255 255);
+  --md-sys-color-tertiary: rgb(29 56 80);
+  --md-sys-color-background: rgb(244 251 248);
+  --md-sys-color-on-background: rgb(22 29 28);
+  --md-sys-color-on-surface-variant: rgb(46 56 54);
+  --md-sys-color-outline: rgb(75 84 83);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  background: #f4fbf8;
+  color: rgb(var(--md-sys-color-on-background));
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 32px;
+}
+
+.mark {
+  width: 88px;
+  height: 88px;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-family: 'Noto Serif KR', serif;
+  font-weight: 700;
+  font-size: 56px;
+  letter-spacing: 0.02em;
+  margin: 0 0 14px;
+}
+
+p.tagline {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgb(46 56 54);
+  margin: 0 0 32px;
+}
+
+footer {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: rgb(75 84 83);
+}
+</style>
+</head>
+<body class="light-medium-contrast">
+  <main>
+    <svg class="mark" viewBox="0 0 460 460" fill="none" aria-hidden="true">
+      <rect width="460" height="460" rx="8" fill="#9DF2E6"/>
+      <rect width="460" height="460" rx="8" stroke="#9DF2E6"/>
+      <path d="M432 440H39.3137C32.1865 440 28.6172 431.383 33.6569 426.343L426.343 33.6569C431.383 28.6171 440 32.1865 440 39.3137V432C440 436.418 436.418 440 432 440Z" fill="#006A62"/>
+    </svg>
+    <h1>민슬</h1>
+    <p class="tagline">minsl</p>
+    <footer>MintSlate Advisory Alliance</footer>
+  </main>
+</body>
+</html>
